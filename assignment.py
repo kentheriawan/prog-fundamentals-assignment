@@ -1,1 +1,2 @@
-print("My favorite programming language is C++")
+print("My name is Nicholas Kent Heriawan")
+print("I like C++")
